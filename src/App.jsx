@@ -1,5 +1,5 @@
-import { use, useEffect, useState } from 'react';
-import Prayer from './components/prayer';
+import { useEffect, useState } from 'react';
+import Prayer from './components/Prayer';
 
 function App() {
 
