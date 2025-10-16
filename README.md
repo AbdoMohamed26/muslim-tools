@@ -54,6 +54,7 @@ Screenshots will be added after the upcoming UI update.
 
 **Abdelrahman Mohamed**  
 [GitHub Profile](https://github.com/AbdoMohamed26)
+[LinkedIn Profile](https://www.linkedin.com/in/abdelrahman-mohamed-8a33b9207/)
 
 ---
 
